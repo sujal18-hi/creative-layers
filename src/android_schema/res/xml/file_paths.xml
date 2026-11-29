@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- App-private product images stored via ImageStorage in filesDir/images -->
+    <files-path
+        name="product_images"
+        path="images/" />
+
+    <!-- Business logo stored in filesDir/logo -->
+    <files-path
+        name="business_logo"
+        path="logo/" />
+
+    <!-- Generated catalogue PDFs stored in filesDir/pdfs -->
+    <files-path
+        name="catalogue_pdfs"
+        path="pdfs/" />
+
+    <!-- Backup ZIP archives stored in filesDir/backups -->
+    <files-path
+        name="backups"
+        path="backups/" />
+
+    <cache-path
+        name="shared_cache"
+        path="." />
+</paths>

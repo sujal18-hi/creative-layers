@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Creative Layers</string>
+
+    <!-- Bottom Navigation Tabs -->
+    <string name="tab_catalogue">Catalogue</string>
+    <string name="tab_notes">Notes</string>
+    <string name="tab_categories">Categories</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Catalogue & Search -->
+    <string name="cd_business_logo">Business logo</string>
+    <string name="cd_showcase_mode">Showcase mode</string>
+    <string name="cd_export_pdf">Export PDF catalogue</string>
+    <string name="cd_toggle_view">Toggle grid or list view</string>
+    <string name="cd_open_draft_cart">Open draft order note</string>
+    <string name="cd_add_product">Add product</string>
+    <string name="cd_share_product">Share product</string>
+    <string name="cd_add_to_order_note">Add to order note</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_search_icon">Search</string>
+    <string name="search_catalogue_hint">Search by name or PD number</string>
+    <string name="empty_catalogue_message">No products yet, tap + to add your first product</string>
+    <string name="empty_search_message">No products found</string>
+    <string name="filter_all">All</string>
+    <string name="filter_uncategorized">Uncategorized</string>
+
+    <!-- Product Detail & Edit -->
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_edit_product">Edit product</string>
+    <string name="cd_delete_product">Delete product</string>
+    <string name="action_whatsapp_share">WhatsApp Share</string>
+    <string name="action_add_to_order_note">Add to order note</string>
+    <string name="product_fallback_title">Product</string>
+    <string name="product_not_found">Product not found</string>
+    <string name="back_to_catalogue">Back to Catalogue</string>
+    <string name="delete_product_title">Delete %1$s?</string>
+    <string name="delete_product_message">This will permanently delete the product and all its images.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="product_deleted_snackbar">Product deleted</string>
+    <string name="action_share">Share</string>
+    <string name="added_to_order_note_snackbar">Added to order note</string>
+    <string name="image_counter_format">%1$d/%2$d</string>
+    <string name="cd_product_thumbnail">Product thumbnail %1$d</string>
+    <string name="cd_close_image_viewer">Close image viewer</string>
+    <string name="no_product_images">No product image available</string>
+
+    <!-- Showcase Mode -->
+    <string name="showcase_subtitle">Customer Showcase</string>
+    <string name="showcase_logo_cd">%1$s logo (long press to exit)</string>
+    <string name="showcase_exit_title">Exit Showcase Mode?</string>
+    <string name="showcase_exit_message">Return to the management view with editing, order notes, and settings controls?</string>
+    <string name="showcase_exit_confirm">Exit Showcase</string>
+    <string name="showcase_stay">Stay in Showcase</string>
+
+    <!-- Profile & Settings Backup/Restore -->
+    <string name="profile_title">Business Profile</string>
+    <string name="profile_pick_logo">Pick Logo</string>
+    <string name="profile_remove_logo">Remove</string>
+    <string name="profile_save">Save Profile</string>
+    <string name="profile_saving">Saving…</string>
+    <string name="profile_generate_pdf">Generate PDF Catalogue</string>
+    <string name="profile_about_title">About / How to use</string>
+    <string name="settings_backup_title">Settings • Backup &amp; Restore</string>
+    <string name="settings_backup_subtitle">Export or restore a single ZIP with Room DB, product images, logo, and manifest.json.</string>
+    <string name="action_backup_zip">Backup ZIP</string>
+    <string name="action_restore_zip">Restore ZIP</string>
+    <string name="action_share_backup_zip">Share Last Backup ZIP</string>
+    <string name="snackbar_view_draft">View</string>
+    <string name="showcase_mode_button">Customer Showcase Mode</string>
+</resources>
